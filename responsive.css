@@ -1,0 +1,201 @@
+/* responsive code is here  */
+@media (max-width: 600px){
+
+    /* NAV */
+    #nav-div{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .menu-div ul{
+        text-align: center;
+        padding: 0;
+    }
+    .menu-div ul li{
+        display: block;
+        margin: 10px 0;
+    }
+    .menu-div ul li a.active-bg{
+    background-color: #A53DFF;
+    border-radius: 5px;
+    color: white;
+    padding: 8px 16px;
+    }
+
+
+
+    /* ABOUT */
+    #about-div{
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+    .info-div h2{
+        font-size: 36px;
+    }
+    .info-div p.para{
+        margin-top: 10px;
+        padding-right: 0;
+    }
+    .div-three{
+        flex-direction: column;
+        margin-top: 30px;
+        padding-right: 0;
+        align-items: center;
+    }
+    .div-three div{
+    background-color: #a43dff31;
+    width: 70%;
+    /* padding: 5px 30px;
+    border-radius: 5px;
+    text-align: center;
+    align-items: center;
+    flex-basis: 33%; */
+    }
+
+    .img-div img{
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    /* PROFESSIONAL */
+    #pro-div{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .pro-img-div img{
+        width: 100%;
+        height: auto;
+    }
+    .icon-div{
+        width: 70%;
+        height: auto;
+    }
+    .icon-div img{
+        width: 50px;
+        height: 50px;
+    }
+    .pro-info-div{
+        text-align: center;
+        padding: 0 30px;
+    }
+
+    /* WORK PROCESS */
+    #work-div{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .work-info-div{
+        padding-right: 0;
+        text-align: center;
+        padding: 0 30px;
+    }
+    .work-four-div{
+        flex-direction: column;
+    }
+
+
+
+    /* PORTFOLIO */
+    #portfolio-section-div{
+        padding: 20px;
+        margin-right: 0;
+    }
+    .six-div{
+        flex-direction: column;
+    }
+    .six-div2{
+        grid-template-columns: 1fr;
+    }
+    .child-div{
+        width: 100%;
+        margin: 10px 0;
+    }
+    .child-div img{
+        width: 100%;
+    }
+
+
+
+    /* DO YOU */
+    #do-you-sction h3{
+        color: white;
+        font-size: 42px;
+        line-height: 50px;
+    }
+
+
+
+    /* BLOG */
+    .blog-div{
+        flex-direction: column;
+    }
+    .blog-div .child-div{
+        width: 100%;
+    }
+    .blog-div .child-div img{
+        width: 100%;
+    }
+
+
+    /* WHAT I DO */
+    #what-i-do-section{
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .div-right{
+        margin-top: 30px;
+    }
+
+
+
+    /* HAPPY */
+    #happy-section{
+        padding: 20px;
+    }
+    #happy-section img{
+        width: 100%;
+    }
+
+    /* TESTIMONIAL */
+    #testimonial-secion{
+        padding: 20px;
+    }
+    #testimonial-secion h6{
+        font-size: 16px;
+        padding: 0 30px;
+    }
+    .h6{
+        font-size: 16px;
+    }
+
+
+    /* CONTACT */
+    #cotact-section{
+        flex-direction: column;
+        margin: 20px;
+    }
+    #cotact-section .left-div .left-div-under{
+        width: 100%;
+    }
+    #cotact-section .right-div form{
+        width: 90%;
+    }
+    .form-group{
+        flex-direction: column;
+    }
+    
+
+    /* FOOTER */
+    #footer-section{
+        flex-direction: column;
+        padding: 50px 20px;
+        text-align: center;
+        gap: 20px;
+    }
+    #footer-section .fd02{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
